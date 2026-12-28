@@ -15,7 +15,7 @@ sudo wget https://marzorati.co/download/iptv -qO /usr/local/bin/iptv && sudo chm
 
 Esegui solo una volta:    
 ```
-iptv https://raw.githubusercontent.com/maginetweb-arch/TVITALIA/refs/heads/main/iptvit.m3u
+iptv https://marzorati.co/download/TV
 ```
 Esegui:   
 ```
