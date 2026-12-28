@@ -1,6 +1,6 @@
 ---
 title: youtube-dl - yt-dlp, estrarre audio alla massima qualità
-date: 2018-06-06 16:00:00 +0200
+date: 2026-12-27 16:00:00 +0200
 author: Stefano Marzorati
 layout: post
 image: 'https://marzorati.co/img/music.png'
