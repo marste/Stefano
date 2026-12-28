@@ -1,5 +1,5 @@
 ---
-title: youtube-dl - yt-dlp, estrarre audio mp3 alla massima qualità
+title: youtube-dl - yt-dlp, estrarre audio alla massima qualità
 date: 2018-06-06 16:00:00 +0200
 author: Stefano Marzorati
 layout: post
@@ -9,7 +9,7 @@ categories:
   - Music
 tags:
   - youtube
-  - youtube-dl
+  - yt-dlp
   - estrarre
   - musica
   - music
@@ -19,8 +19,9 @@ tags:
   - maximum
   - audio
   - mp3
+  - opus
 ---
 Esempio:   
 ```
-yt-dlp.exe -x --audio-format mp3 --audio-quality 0 "URL_DEL_VIDEO"
+yt-dlp -f bestaudio -x --audio-format best "URL"
 ```
