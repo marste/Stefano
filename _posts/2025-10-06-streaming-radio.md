@@ -133,6 +133,7 @@ label[for="radio-select"] {
 	<option value="https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiodeejaybck/radiodeejaybck/play1.m3u8">Radio Deejay</option>
     <option value="https://hardcorepower.beheerstream.nl:8012/stream">Hardcore Power Radio</option>
     <option value="https://regiocast.streamabc.net/regc-90s90stechno2195701-mp3-192-2408420">90s 90s Techno</option>
+	<option value="https://media-ssl.musicradio.com/Capital-M-Buzz?isLoggedIn=true&dax_version=release_7840&dax_player=GlobalPlayer&dax_platform=Web&delivery_type=streaming&gdpr_consent=&gigya_id=c22eff3be6764449ae4377ba1338e22b">Capital Buzz</option>
     <option value="https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiodeejay30songs/radiodeejay30songs/play1.m3u8">30 Songs - Deejay</option>
     <option value="https://hls1.eu.peppermindmedia.com/247spice/247Spice-192000.m3u8">247 Spice</option>
     <option value="https://stream.discoradio.radio/audio/disco.stream_aac64/chunklist.m3u8">Disco Radio</option>
